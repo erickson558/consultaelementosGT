@@ -1,3 +1,0 @@
-# comparaSM
-
-Proyecto comparaSM.
